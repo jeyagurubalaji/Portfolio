@@ -44,6 +44,14 @@ const projects = [
     liveUrlRender: "https://truedetective-kw11.onrender.com",
     liveUrlStreamlit: "https://truedetective.streamlit.app",
   },
+  {
+    title: "NewsNow – Worldwide News Aggregator",
+    description:
+      "Built and deployed a real-time global news aggregator featuring country-specific headlines, category filtering, search, and personalized article bookmarking. Implemented account registration, sign-in, Google sign-in, and OTP-based password recovery alongside multi-language translation. Added text-to-speech story playback, QR code sharing, and reliable cloud database connectivity for live access.",
+    tags: ["React", "Express.js", "MongoDB", "Node.js"],
+    githubUrl: "https://github.com/jeyagurubalaji/NewsNow-WorldWide-NewsAggregator",
+    liveUrl: "https://newsnow-aggregator.vercel.app",
+  },
 ]
 
 export default function ProjectsSection() {
@@ -96,6 +104,18 @@ export default function ProjectsSection() {
                     GitHub
                   </a>
                 )}
+                {project.liveUrlRender && (
+                  <a
+                    href={project.liveUrlRender}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 text-sm text-muted-foreground transition-colors hover:text-primary"
+                    aria-label={`Render live app for ${project.title}`}
+                  >
+                    <ExternalLink className="h-4 w-4" />
+                    Render
+                  </a>
+                )}
                 {project.liveUrl && (
                   <a
                     href={project.liveUrl}
@@ -118,18 +138,6 @@ export default function ProjectsSection() {
                   >
                     <ExternalLink className="h-4 w-4" />
                     Streamlit
-                  </a>
-                )}
-                {project.liveUrlRender && (
-                  <a
-                    href={project.liveUrlRender}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1.5 text-sm text-muted-foreground transition-colors hover:text-primary"
-                    aria-label={`Render live app for ${project.title}`}
-                  >
-                    <ExternalLink className="h-4 w-4" />
-                    Render
                   </a>
                 )}
                 {project.apkUrl && (
