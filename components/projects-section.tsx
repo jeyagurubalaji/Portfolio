@@ -1,39 +1,30 @@
 import { ExternalLink, Github, Download } from "lucide-react"
 
 const projects = [
+
+   {
+      title: "MovieHub – AI Movie Discovery & Recommendation Hub",
+      description:
+        "MovieHub is a full-stack AI-powered movie discovery platform for exploring movies and TV series, getting personalized recommendations, and interacting with an AI movie assistant.",
+      tags: ["JavaScript", "React js", "Node js", "Express js", "MongoDB"],
+      githubUrl: "https://github.com/jeyagurubalaji/MovieHub-MovieRecommendationHub",
+      liveUrl: "https://moviehub03.vercel.app",
+   },
   {
-    title: "FarukFashion-Website",
+    title: "FarukFashion-Web",
     description:
-      "Developed a high-performance e-commerce web application featuring dynamic product catalogs, secure Google OAuth authentication, and a comprehensive administrative management dashboard.",
-    tags: ["SpringBoot", "React", "MongoDB"],
-    githubUrl: "https://github.com/jeyagurubalaji/FarukFashion-E-Commerce-Website",
-    liveUrl: "https://farukfashion.vercel.app",
+      "Full-stack e-commerce web platform for bags featuring product catalog filtering, search, shopping cart with GST calculation, and Razorpay. Provides an admin dashboard for managing products, stock, orders, customers, and promotional offers.",
+    tags: ["JavaScript", "React js", "Node js", "Express js", "MongoDB"],
+    githubUrl: "https://github.com/jeyagurubalaji/FarukFashion-E-Commerce-Web",
+    liveUrl: "https://farukfashion01.vercel.app",
   },
   {
-    title: "FarukFashion-Mobile App",
-    description:
-      "Built a cross-platform Flutter mobile application equipped with seamless native Google Sign-In, Razorpay payment processing, and an optimized mobile shopping interface.",
-    tags: ["Dart", "Express", "MongoDB"],
-    githubUrl: "https://github.com/jeyagurubalaji/FarukFashion-E-Commerce-App",
-    liveUrl: "https://farukfashion-app.vercel.app",
-    apkUrl: "/FarukFashion.apk",
-  },
-  {
-    title: "Campus Cleaning – Duty Management & Verification System",
-    description:
-      "Role-based system for Admin duty assignment, Sweeper task completion, and Invigilator verification or rejection of classroom and laboratory cleaning with full digital tracking.",
-    tags: ["Dart", "Express", "MongoDB"],
-    githubUrl: "https://github.com/jeyagurubalaji/CampusCleaning-DutyManagementApp",
-    liveUrl: "https://campuscleaning.vercel.app",
-    apkUrl: "/CampusCleaning.apk",
-  },
-  {
-    title: "MovieTime – Movie Discovery & Recommendation Hub",
-    description:
-      "Built a feature-packed cinema discovery platform delivering real-time trending updates, AI-driven personalized recommendations, interactive rating predictions with score breakdowns, custom watchlist libraries, interactive games and seamless multi-language accessibility.",
-    tags: ["React", "MongoDB", "SpringBoot"],
-    githubUrl: "https://github.com/jeyagurubalaji/MovieTime-MovieRecommendationHub",
-    liveUrl: "https://movietimehub.vercel.app",
+      title: "NewsNow – Worldwide News Aggregator",
+      description:
+        "Built and deployed a real-time global news aggregator featuring country-specific headlines, category filtering, search, and personalized article bookmarking. Implemented account registration, sign-in, Google sign-in, and OTP-based password recovery alongside multi-language translation. Added text-to-speech story playback, QR code sharing, and reliable cloud database connectivity for live access.",
+      tags: ["React", "Express.js", "MongoDB", "Node.js"],
+      githubUrl: "https://github.com/jeyagurubalaji/NewsNow-WorldWide-NewsAggregator",
+      liveUrl: "https://newsnow-aggregator.vercel.app",
   },
   {
     title: "True Detective – FakeNewsDetector",
@@ -43,14 +34,6 @@ const projects = [
     githubUrl: "https://github.com/jeyagurubalaji/TrueDetective-FakeNewsDetector",
     liveUrlRender: "https://truedetective-kw11.onrender.com",
     liveUrlStreamlit: "https://truedetective.streamlit.app",
-  },
-  {
-    title: "NewsNow – Worldwide News Aggregator",
-    description:
-      "Built and deployed a real-time global news aggregator featuring country-specific headlines, category filtering, search, and personalized article bookmarking. Implemented account registration, sign-in, Google sign-in, and OTP-based password recovery alongside multi-language translation. Added text-to-speech story playback, QR code sharing, and reliable cloud database connectivity for live access.",
-    tags: ["React", "Express.js", "MongoDB", "Node.js"],
-    githubUrl: "https://github.com/jeyagurubalaji/NewsNow-WorldWide-NewsAggregator",
-    liveUrl: "https://newsnow-aggregator.vercel.app",
   },
 ]
 
