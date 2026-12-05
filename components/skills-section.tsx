@@ -24,17 +24,13 @@ const skillCategories = [
   {
     icon: Globe,
     title: "Web Development",
-    skills: ["HTML", "CSS", "JavaScript", "React"],
+    skills: ["HTML", "CSS", "JavaScript", "React js","Node js","Express js"],
   },
-  {
-    icon: Smartphone,
-    title: "App Development",
-    skills: ["Dart", "Express"],
-  },
+
   {
     icon: Cpu,
     title: "Others",
-    skills: ["Data Structure & Algorithm"],
+    skills: ["Data Structure & Algorithms"],
   },
 ]
 
