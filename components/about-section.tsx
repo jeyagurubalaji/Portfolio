@@ -11,13 +11,13 @@ const highlights = [
     icon: Code2,
     title: "Full Stack Developer",
     description:
-      "Experienced in designing and building scalable full-stack web and mobile applications using Java, Spring Boot, React.js, Flutter,Express js and MongoDB with secure RESTful APIs.",
+      "Bridging clean frontend design with solid backend architecture to deliver smooth, end-to-end web products.",
   },
   {
     icon: Brain,
     title: "AI & Machine Learning",
     description:
-      "Specializing in Natural Language Processing (NLP), semantic vector matching, model explainability (SHAP), and real-time inference pipelines using Python, scikit-learn, XGBoost, and FastAPI.",
+      "Turning raw information into smart, explainable capabilities that enhance everyday digital experiences.",
   },
   {
     icon: Lightbulb,
