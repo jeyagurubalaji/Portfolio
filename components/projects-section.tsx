@@ -11,7 +11,7 @@ const projects = [
       liveUrl: "https://moviehub03.vercel.app",
    },
   {
-    title: "FarukFashion-Web",
+    title: "FarukFashion-E-Commerce-Web",
     description:
       "Full-stack e-commerce web platform for bags featuring product catalog filtering, search, shopping cart with GST calculation, and Razorpay. Provides an admin dashboard for managing products, stock, orders, customers, and promotional offers.",
     tags: ["JavaScript", "React js", "Node js", "Express js", "MongoDB"],
