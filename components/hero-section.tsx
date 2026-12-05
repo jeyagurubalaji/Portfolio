@@ -15,9 +15,8 @@ export default function HeroSection() {
 
       {/* Description */}
       <p className="mx-auto mt-6 max-w-2xl text-base text-muted-foreground sm:text-lg leading-relaxed text-balance">
-        Innovative Full-Stack & AI Engineer skilled in building modern web interfaces, high-throughput backends, and customized machine
-        learning workflows. Adept at transforming complex requirements into reliable, production-ready software across web and mobile
-        platforms.
+        Focused on building intelligent features that analyze patterns, understand language, and make clear, trustworthy predictions.
+        Bridging clean frontend design with solid backend architecture to deliver smooth, end-to-end web products.
       </p>
 
       {/* Action Buttons Section */}
