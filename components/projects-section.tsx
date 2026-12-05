@@ -21,7 +21,7 @@ const projects = [
   {
       title: "NewsNow – Worldwide News Aggregator",
       description:
-        "Built and deployed a real-time global news aggregator featuring country-specific headlines, category filtering, search, and personalized article bookmarking. Implemented account registration, sign-in, Google sign-in, and OTP-based password recovery alongside multi-language translation. Added text-to-speech story playback, QR code sharing, and reliable cloud database connectivity for live access.",
+        "Built and deployed a real-time global news aggregator featuring country-specific headlines, category filtering, search, and personalized article bookmarking, multi-language translation. Added text-to-speech story playback, QR code sharing.",
       tags: ["React", "Express.js", "MongoDB", "Node.js"],
       githubUrl: "https://github.com/jeyagurubalaji/NewsNow-WorldWide-NewsAggregator",
       liveUrl: "https://newsnow-aggregator.vercel.app",
@@ -29,7 +29,7 @@ const projects = [
   {
     title: "True Detective – FakeNewsDetector",
     description:
-      "A multi-modal fact-checking engine supporting real-time news claim verification, live web search corroboration, automated OCR image and video frame analysis, clickbait sensationalism metering, Developed SHAP-style model explainability dashboards displaying top token weights alongside downloadable PDF audit reporting.",
+      "A multi-modal fact-checking engine supporting real-time news claim verification, live web search corroboration, clickbait sensationalism metering, Developed SHAP-style model explainability dashboards displaying top token weights,downloadable PDF reporting.",
     tags: ["Python", "Scikit-learn", "Streamlit", "PyTesseract"],
     githubUrl: "https://github.com/jeyagurubalaji/TrueDetective-FakeNewsDetector",
     liveUrlRender: "https://truedetective-kw11.onrender.com",
